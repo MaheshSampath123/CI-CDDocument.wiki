@@ -1,4 +1,4 @@
-### Welcome to the CI-CDDocument.
+### Welcome to the MVC Deployment and hosting Document.
 
 1. Create a Git Repository for the MVC Application
 Go to [Azure DevOps](https://dev.azure.com/).
