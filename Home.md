@@ -61,5 +61,6 @@
 ![image](https://github.com/user-attachments/assets/1a1ca1bf-31da-41ec-9761-7af591c55240)
 33. Click on save and create the release
 ![image](https://github.com/user-attachments/assets/fe470626-61dc-4a3d-8a6e-f91011d96611)
-    This is the process for creating the MVC application and hosting in the Azure.
+    
+This is the process for creating the MVC application and hosting in the Azure.
 
