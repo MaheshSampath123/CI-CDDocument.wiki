@@ -62,5 +62,5 @@
 33. Click on save and create the release
 ![image](https://github.com/user-attachments/assets/fe470626-61dc-4a3d-8a6e-f91011d96611)
     
-This is the process for creating the MVC application and hosting in the Azure.
+Here's a summarized version of the entire process, from setting up the repository and creating an MVC application to deploying it using Azure DevOps pipelines
 
