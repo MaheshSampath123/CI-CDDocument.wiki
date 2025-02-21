@@ -18,10 +18,8 @@
 10. Launch the Visual Studio and select the cloned repository folder and create MVC application
 ![image](https://github.com/user-attachments/assets/fba243ce-0f6d-4416-8455-8e996eab6efe)
 11. Click on create and project will be created like below snippet
-
 ![image](https://github.com/user-attachments/assets/f2c5fa8b-f53e-4cc4-924c-1680dd0b3684)
-12. Find the inital commit changes and stage the changes and add comment for that commit and click on commit Stage and push.
-
+12. Find the staged inital commit changes and click on commit Stage and push.
 ![image](https://github.com/user-attachments/assets/d2b411f6-58c8-4466-bb6b-101143ef6228)
 13. After push you'll find the below snippet
 ![image](https://github.com/user-attachments/assets/9bf46935-958c-45e4-9b53-3359b2de17c6)
